@@ -151,6 +151,18 @@ Add to `~/.codeium/windsurf/mcp_config.json`:
 }
 ```
 
+### Grok, OpenClaw and Perplexity
+
+- Grok (xAI API): pass the workspace server as a remote MCP tool in the
+  request and a skill as the system message. Example in
+  [`adsbeast/clients/grok`](./adsbeast/clients/grok/README.md).
+- OpenClaw: reads the same skill folders from `~/.agents/skills`; the Codex
+  install script copies them there. See
+  [`adsbeast/clients/openclaw`](./adsbeast/clients/openclaw/README.md).
+- Perplexity: add the workspace URL as a custom MCP connector with OAuth
+  sign-in. There is no skill format; paste a skill into a Space. See
+  [`adsbeast/clients/perplexity`](./adsbeast/clients/perplexity/README.md).
+
 ### Any other MCP client
 
 Point it at the URL with the header. Most clients take this shape:

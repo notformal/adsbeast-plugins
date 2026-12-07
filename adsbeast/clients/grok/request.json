@@ -1,0 +1,20 @@
+{
+  "model": "grok-4.7",
+  "input": [
+    {"role": "system", "content": "Paste the workflow text of one ADS Beast skill here."},
+    {"role": "user", "content": "Check my ADS Beast connection and list my clients."}
+  ],
+  "tools": [
+    {
+      "type": "mcp",
+      "server_url": "https://adsbeast.pro/api/mcp/workspace",
+      "server_label": "adsbeast",
+      "authorization": "PUT_YOUR_ADSBEAST_KEY_HERE"
+    },
+    {
+      "type": "mcp",
+      "server_url": "https://adsbeast.pro/api/mcp",
+      "server_label": "ad-spec-guard"
+    }
+  ]
+}

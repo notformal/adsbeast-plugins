@@ -48,13 +48,8 @@ actually carries, and is the first thing to call when something is refused.
 
 ## Workflows
 
-Twelve skills ship with the plugin. They tell the assistant which tools to
-call, in what order, and where to stop and ask: `account-audit`,
-`wasted-spend-hunt`, `search-terms-negatives`, `campaign-launch`,
-`budget-pacing-check`, `weekly-report`, `conversion-tracking-check`,
-`lead-pipeline-review`, `creative-fatigue-check`,
-`cross-platform-comparison`, `competitor-ads-review` and
-`connect-adsbeast`.
+Twenty-six skills ship with the plugin. They tell the assistant which tools to
+call, in what order, and where to stop and ask: `account-audit`, `wasted-spend-hunt`, `search-terms-negatives`, `campaign-launch`, `budget-pacing-check`, `weekly-report`, `conversion-tracking-check`, `lead-pipeline-review`, `creative-fatigue-check`, `cross-platform-comparison`, `competitor-ads-review`, `paused-campaign-launch`, `budget-reallocation`, `bid-strategy-review`, `google-ads-deep-audit`, `meta-ads-deep-audit`, `ad-disapprovals-fix`, `kpi-goal-check`, `morning-briefing`, `campaign-diagnosis`, `ad-copy-refresh`, `lead-outcome-sync`, `portfolio-review`, `client-report-send`, `seo-aeo-visibility` and `connect-adsbeast`.
 
 Every workflow checks the connection with `whoami` first, reports amounts in
 the currency of the ad account, never repeats a create that failed, and asks
@@ -64,7 +59,7 @@ In Claude Code they are also commands: `/adsbeast:audit`,
 `/adsbeast:wasted-spend`, `/adsbeast:launch`, `/adsbeast:pacing`,
 `/adsbeast:weekly`, `/adsbeast:tracking-check`, `/adsbeast:leads`,
 `/adsbeast:creative-fatigue`, `/adsbeast:compare-platforms`,
-`/adsbeast:competitors`.
+`/adsbeast:competitors`, `/adsbeast:launch-paused`, `/adsbeast:reallocate`, `/adsbeast:diagnose`, `/adsbeast:briefing`, `/adsbeast:goals`.
 
 ## Changes and campaigns
 
@@ -177,3 +172,14 @@ published articles are kept out of search. Sites launch gradually: 2 new
 articles a day, plus 1 a week up to 6, one language version of a topic a day.
 A search-traffic cliff pauses publishing until a person lifts it. An
 integration key can read this state but cannot change it.
+
+## Which AI model writes the answers
+
+Some tools return text written by an AI model: audit summaries, ad copy,
+reports, forecasts and analysis. That text is not written by Claude. ADS Beast,
+built and operated by Denha Nexus s.r.o., sends the request through its own
+model gateway: first to open-weight models it hosts itself, and if they are
+unavailable to one of these providers: DeepSeek, Moonshot AI (Kimi), Google
+Gemini, Groq, xAI, Cerebras or Anthropic. Tools that only read data from your
+workspace or ad accounts return it without passing it to a model.
+

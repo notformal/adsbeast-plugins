@@ -1,0 +1,46 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "pro.adsbeast/adsbeast",
+  "title": "ADS Beast",
+  "description": "Ad account audits, analytics, leads and campaign changes that run only from an approved preview.",
+  "version": "1.4.1",
+  "websiteUrl": "https://adsbeast.pro",
+  "repository": {
+    "url": "https://github.com/notformal/adsbeast-plugins",
+    "source": "github",
+    "id": "1385269349",
+    "subfolder": "adsbeast"
+  },
+  "icons": [
+    {
+      "src": "https://raw.githubusercontent.com/notformal/adsbeast-plugins/main/adsbeast/assets/logo.svg",
+      "mimeType": "image/svg+xml",
+      "sizes": [
+        "any"
+      ]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://adsbeast.pro/api/mcp/workspace",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "Optional. Clients that support OAuth sign in through the ADS Beast consent screen and need no header. Otherwise: Bearer followed by a scoped ADS Beast API key (absk_...), created by an admin under API Keys.",
+          "value": "Bearer {api_key}",
+          "isRequired": false,
+          "isSecret": true,
+          "variables": {
+            "api_key": {
+              "description": "Scoped ADS Beast API key, starts with absk_.",
+              "isRequired": false,
+              "isSecret": true,
+              "placeholder": "absk_..."
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

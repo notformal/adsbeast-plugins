@@ -65,13 +65,27 @@ instead of improvising the order of calls:
 | Tired creatives, rising frequency | `creative-fatigue-check` |
 | Which platform works better | `cross-platform-comparison` |
 | What competitors advertise | `competitor-ads-review` |
+| Launch a draft paused | `paused-campaign-launch` |
+| Move budget between campaigns | `budget-reallocation` |
+| Bid strategy and targets | `bid-strategy-review` |
+| Google Ads audit | `google-ads-deep-audit` |
+| Meta Ads audit | `meta-ads-deep-audit` |
+| Rejected or limited ads | `ad-disapprovals-fix` |
+| Are we on target | `kpi-goal-check` |
+| What needs attention today | `morning-briefing` |
+| Why did this campaign get worse | `campaign-diagnosis` |
+| New ad copy | `ad-copy-refresh` |
+| Send sales back to the platforms | `lead-outcome-sync` |
+| How are all clients doing | `portfolio-review` |
+| Send the client report | `client-report-send` |
+| SEO and AI-answer visibility | `seo-aeo-visibility` |
 | A tool answered 401 or 403 | `connect-adsbeast` |
 
 The same workflows are available as commands: `/adsbeast:audit`,
 `/adsbeast:wasted-spend`, `/adsbeast:launch`, `/adsbeast:pacing`,
 `/adsbeast:weekly`, `/adsbeast:tracking-check`, `/adsbeast:leads`,
 `/adsbeast:creative-fatigue`, `/adsbeast:compare-platforms`,
-`/adsbeast:competitors`.
+`/adsbeast:competitors`, `/adsbeast:launch-paused`, `/adsbeast:reallocate`, `/adsbeast:diagnose`, `/adsbeast:briefing`, `/adsbeast:goals`.
 
 ## Ad copy and specs
 

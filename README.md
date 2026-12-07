@@ -35,7 +35,7 @@ web they cannot be added from a catalogue today.
 
 ## Tool groups of the workspace server
 
-The workspace server serves <!-- generated:tool-count -->187<!-- /generated --> tools. The table shows the groups the
+The workspace server serves <!-- generated:tool-count -->225<!-- /generated --> tools. The table shows the groups the
 workflows below rely on; the full, current list is the server's own, and
 `tools/list` answers without a key.
 
@@ -75,10 +75,24 @@ the connection and ends by saying what it could not check.
 | `creative-fatigue-check` | Ads the audience has seen too often, on Meta and TikTok |
 | `cross-platform-comparison` | Platforms side by side on cost per result and return |
 | `competitor-ads-review` | What competitors advertise, observed and inferred kept apart |
+| `paused-campaign-launch` | Putting a finished Google or Meta draft into the account, paused |
+| `budget-reallocation` | Moving budget from waste to campaigns that can use it |
+| `bid-strategy-review` | Whether each campaign runs the right bid strategy and target |
+| `google-ads-deep-audit` | A full Google Ads review: ad strength, duplicate keywords, conversions |
+| `meta-ads-deep-audit` | A full Meta review: pixel, learning phase, placements, fatigue |
+| `ad-disapprovals-fix` | Rejected ads, why, and compliant replacements |
+| `kpi-goal-check` | Goals against reality and campaigns about to miss them |
+| `morning-briefing` | What needs a person today across the workspace |
+| `campaign-diagnosis` | Why one campaign got worse on one KPI |
+| `ad-copy-refresh` | New ad copy added to a live campaign as a new ad |
+| `lead-outcome-sync` | Sending CRM outcomes back so platforms learn from sales |
+| `portfolio-review` | Every client at once for the agency owner |
+| `client-report-send` | Writing a client report and emailing it on request |
+| `seo-aeo-visibility` | Search positions and mentions in AI answers |
 | `connect-adsbeast` | A tool answered 401 or 403 |
 
 In Claude Code, Cursor and Gemini CLI the same workflows are commands, for
-example `/adsbeast:audit` and `/adsbeast:launch`.
+example `/adsbeast:audit`, `/adsbeast:launch` and `/adsbeast:launch-paused`.
 
 Every tool call counts against the monthly allowance of the plan, and
 `whoami` reports how many calls are left. The skills are written to ask

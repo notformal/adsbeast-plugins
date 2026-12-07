@@ -23,6 +23,15 @@ valid for 15 minutes and usable once. The second submits that preview and
 nothing else. Unless the client opted in to automatic changes of that kind, a
 person then approves it in ADS Beast. A new campaign is always created paused.
 
+## Which AI model writes the answers
+
+Some tools return text written by an AI model: audit summaries, ad copy,
+reports, forecasts and analysis. That text is not written by Claude. ADS Beast,
+built and operated by Denha Nexus s.r.o., sends the request through its own
+model gateway: first to open-weight models it hosts itself, and if they are
+unavailable to one of these providers: DeepSeek, Moonshot AI (Kimi), Google
+Gemini, Groq, xAI, Cerebras or Anthropic. Tools that only read data from your
+workspace or ad accounts return it without passing it to a model.
 ## Skills
 
 Account audit, wasted-spend hunt, search terms and negatives, campaign launch,
