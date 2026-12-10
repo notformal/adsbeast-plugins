@@ -1,32 +1,32 @@
 ---
 name: portfolio-review
-description: Workflow for a review across every client of the ADS Beast workspace, best and worst performers, platform trends, shared problems and campaigns in a critical state. Use this when an agency owner or team lead asks how all clients are doing, which clients need attention, for a portfolio or book of business review, or a monthly management summary. The workflow checks the connection with whoami, reads analytics_portfolio, analytics_cross_client_insights and audit_campaign_portfolio, keeps spend per currency, and lists the clients that need a person first.
+description: Workflow for a review across every client of the ADS Beast workspace, the strongest and weakest accounts, shared problems and campaigns in a critical state. Use this when an agency owner or team lead asks how all clients are doing, which clients need attention, or for a monthly portfolio summary. The workflow checks the connection with whoami, reads analytics_portfolio, analytics_cross_client_insights and audit_campaign_portfolio, keeps spend per currency, and lists the clients that need a person first.
 ---
 
 # Portfolio review
 
-Every client at once, for the person who runs the agency.
+Every client at once, for an agency owner.
 
 ## Steps
 
 1. Call `whoami`. Needs `read:clients` and `read:campaigns`. A key bound
-   to one client cannot run this; say so and stop.
-2. Call `list_clients` for the roster and their status.
-3. Call `analytics_portfolio` with `days` (30 unless named). It takes a
+   to one client cannot do this review. Say so and stop.
+2. Call `list_clients` for the clients and their status.
+3. Call `analytics_portfolio` with `days` set to 30 unless the person names another period. It takes a
    while; answer `status: running` as the safety rules say.
-4. Call `analytics_cross_client_insights` with the same `days`: platforms
-   that sag for most clients, shared niche problems.
+4. Call `analytics_cross_client_insights` with the same `days`. It shows
+   platforms that are weak for most clients and problems a niche shares.
 5. Call `audit_campaign_portfolio` with `only_active` true for campaigns
    in a critical state, without conversions or without goals.
 6. Call `client_goals` without a `client_id` for goal status across
    clients.
 7. Write the review: clients that need attention first, each with the
-   reason and the next workflow; then patterns across clients. Spend is
+   reason and the workflow to use next. Patterns across clients follow. Spend is
    reported per currency, never as one total across currencies.
 
 ## Reporting the result
 
-- Clients ranked by urgency with the evidence.
+- Clients in order of urgency, with the figures behind it.
 - Cross-client patterns, labelled as observations over this period.
 - Clients with no data, named as not checked.
 
