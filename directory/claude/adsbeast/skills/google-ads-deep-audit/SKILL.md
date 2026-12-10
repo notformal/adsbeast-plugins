@@ -32,7 +32,7 @@ through one Google Ads account properly.
    the tools measured apart from what the audit text infers.
 10. Offer fixes one at a time. Weak ads: `prepare_google_rsa_variations`
     with the `client_id`, the `ad_variations` you wrote and checked
-    against the platform limits (ad-spec-guard, if installed), and a
+    against the platform limits (ad-spec-guard, if available), and a
     `reason`; new ads are created paused. Duplicates:
     `prepare_google_keyword_overlap_fix` with the `client_id` and a
     `reason`. Show each preview and call `execute_prepared_change` only on

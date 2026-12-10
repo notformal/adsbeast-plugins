@@ -25,7 +25,7 @@ report, so the hunt says so instead of guessing at queries.
    campaign and the KPI goals. The goal is the yardstick: "expensive" means
    expensive against this client's own target, not against an industry
    average.
-4. Call `audit_wasted_spend` with the `client_id` and a `days` window. It
+4. Call `audit_wasted_spend` with the `client_id` and a `days` period. It
    returns campaigns with spend and no conversions or with a cost per
    result far above target. Every amount (`total_spend`, `waste_estimate`,
    the reason texts and `total_waste_by_currency`) is in that campaign's
@@ -68,7 +68,7 @@ report, so the hunt says so instead of guessing at queries.
 
 Do not call a campaign waste on a few days or a few dozen clicks. State the
 window and the volume next to each verdict, and mark thin ones as "not
-enough data yet". If the ad-spec-guard plugin is installed, run its
+enough data yet". If the ad-spec-guard tools are available, run its
 decision-readiness check before suggesting a pause.
 
 ## Reporting the result

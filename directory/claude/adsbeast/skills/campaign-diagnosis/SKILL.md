@@ -11,7 +11,7 @@ One campaign, one problem, the likely causes in order.
 
 1. Call `whoami`. Needs `read:campaigns`.
 2. Find the campaign with `campaign_search` or `list_campaigns`, then
-   `get_campaign` for its settings and currency.
+   `get_campaign` for its setup and currency.
 3. Call `analytics_compare_periods` with the `client_id`,
    `current_days` and `previous_days` (7 and 7 unless the person names a
    window). It shows what changed and by how much.

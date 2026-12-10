@@ -19,7 +19,7 @@ limits, added as a new ad without touching the old ones.
    cause of a low conversion rate.
 4. Call `creative_copy_generate` with the `client_id`, `platform`,
    `ad_type` and `count`. The variants are saved as drafts in ADS Beast.
-5. Check every line: platform limits with ad-spec-guard if installed,
+5. Check every line: platform limits with ad-spec-guard if available,
    and `creative_copy_humanize` with `surface` `ad_copy`. Rewrite lines
    that fail. Never add a claim (price, discount, guarantee) that is not
    in the client's data.

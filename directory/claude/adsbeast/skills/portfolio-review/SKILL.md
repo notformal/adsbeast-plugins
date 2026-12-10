@@ -1,6 +1,6 @@
 ---
 name: portfolio-review
-description: Workflow for a review across every client of the ADS Beast workspace, best and worst performers, platform trends, shared problems and campaigns in a critical state. Use this when an agency owner or team lead asks how all clients are doing, which clients need attention, for a portfolio or book-of-business review, or a monthly management summary. The workflow checks the connection with whoami, reads analytics_portfolio, analytics_cross_client_insights and audit_campaign_portfolio, keeps spend per currency, and lists the clients that need a person first.
+description: Workflow for a review across every client of the ADS Beast workspace, best and worst performers, platform trends, shared problems and campaigns in a critical state. Use this when an agency owner or team lead asks how all clients are doing, which clients need attention, for a portfolio or book of business review, or a monthly management summary. The workflow checks the connection with whoami, reads analytics_portfolio, analytics_cross_client_insights and audit_campaign_portfolio, keeps spend per currency, and lists the clients that need a person first.
 ---
 
 # Portfolio review
@@ -27,7 +27,7 @@ Every client at once, for the person who runs the agency.
 ## Reporting the result
 
 - Clients ranked by urgency with the evidence.
-- Cross-client patterns, labelled as observations from this window.
+- Cross-client patterns, labelled as observations over this period.
 - Clients with no data, named as not checked.
 
 ## Safety rules

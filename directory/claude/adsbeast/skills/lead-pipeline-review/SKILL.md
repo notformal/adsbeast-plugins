@@ -67,7 +67,7 @@ contact data into another tool or service.
 
 ## Reporting the result
 
-- Counts per stage and per source for the window.
+- Counts per stage and per source for the period.
 - Stuck leads and silent sources.
 - For an outcome push: rows sent, matched, applied, skipped, with the
   reason for each skip.

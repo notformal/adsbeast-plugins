@@ -34,7 +34,7 @@ connects again.
 ## When a tool refuses
 
 - 401: the connection expired or was revoked. Ask the person to reconnect from
-  the assistant's connector settings.
+  the assistant's list of connections.
 - 403 on a write: the connection was approved as read only. Say which action
   was refused and that an owner or admin can reconnect with proposals allowed.
 - A plan limit: say which limit was reached and that the workspace owner can

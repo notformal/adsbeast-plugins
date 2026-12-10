@@ -19,7 +19,7 @@ deliver. Find them, explain why, and replace them.
    reply does not name.
 4. For each ad worth replacing, write a compliant version. Check every
    headline and description against the platform limits with the
-   ad-spec-guard tools if installed, and run `creative_copy_humanize`
+   ad-spec-guard tools if available, and run `creative_copy_humanize`
    with `surface` `ad_copy` on the text.
 5. Show the replacement next to the rejected ad and get a yes.
 6. Call `prepare_ad_create` with the `campaign_id`, a `name`, the

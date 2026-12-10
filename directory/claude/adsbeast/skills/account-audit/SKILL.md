@@ -74,7 +74,7 @@ could not show.
 
 Judge thin data honestly. A campaign with a handful of clicks has not
 proved anything either way; say the sample is too small instead of calling
-it a loser. If the ad-spec-guard plugin is installed, its
+it a loser. If the ad-spec-guard tools are available, its
 decision-readiness check is the right gate before a pause is suggested.
 
 ## Reporting the result

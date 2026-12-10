@@ -27,7 +27,7 @@ client stands in search and in AI answers.
 
 ## Reporting the result
 
-- Rank changes with the window.
+- Rank changes with the period.
 - AI visibility score, labelled as a sample.
 - What was not checked (backlinks, Core Web Vitals) unless run.
 
